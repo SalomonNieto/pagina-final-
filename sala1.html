@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sala 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="contenedor">
+    <h1>Sala 1: Base del Faro</h1>
+
+    <p>
+      En el suelo hay objetos viejos: una cuerda, una linterna y un radio.
+    </p>
+
+    <img src="img/sala1.jpg" class="imagen">
+
+    <h2>¿Qué objeto te permite comunicarte afuera?</h2>
+
+    <button onclick="respuestaSala1('cuerda')">Cuerda</button>
+    <button onclick="respuestaSala1('radio')">Radio</button>
+    <button onclick="respuestaSala1('linterna')">Linterna</button>
+
+    <p id="resultado"></p>
+
+    <a class="volver" href="index.html">Volver</a>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

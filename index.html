@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Escape del Faro Abandonado</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="contenedor">
+    <h1>Escape del Faro Abandonado</h1>
+
+    <p>
+      La tormenta bloqueó la salida del faro. Para escapar, necesitas encontrar
+      los tres números escondidos en sus salas.
+    </p>
+
+    <img src="img/inicio.jpg" class="imagen">
+
+    <div class="botones">
+      <a href="sala1.html">Sala 1</a>
+      <a href="sala2.html">Sala 2</a>
+      <a href="sala3.html">Sala 3</a>
+    </div>
+
+    <section class="codigo">
+      <h2>Código final</h2>
+      <input type="text" id="codigo" placeholder="Ingresa el código">
+      <button onclick="verificarCodigo()">Abrir puerta</button>
+      <p id="resultado"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

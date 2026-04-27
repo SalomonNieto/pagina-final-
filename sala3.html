@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sala 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="contenedor">
+    <h1>Sala 3: Control</h1>
+
+    <p>
+      El sistema del faro está dañado.  
+      Debes activar la combinación correcta para encenderlo.
+    </p>
+
+    <img src="img/sala3.jpg" class="imagen">
+
+    <h2>Pistas</h2>
+    <p>El interruptor rojo no funciona solo.</p>
+    <p>El azul funciona únicamente si otro está activo.</p>
+    <p>El verde apaga el sistema si está solo.</p>
+
+    <h2>Panel de control</h2>
+
+    <div class="panel">
+      <button class="switch" id="rojo">Rojo</button>
+      <button class="switch" id="azul">Azul</button>
+      <button class="switch" id="verde">Verde</button>
+    </div>
+
+    <p id="resultado"></p>
+
+    <a class="volver" href="index.html">Volver</a>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
